@@ -1,0 +1,15 @@
+{
+  "name": "gomycode-rest-api-checkpoint",
+  "version": "1.0.0",
+  "description": "GOMYCODE Express and Mongoose REST API checkpoint",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "mongoose": "^8.18.0"
+  }
+}
